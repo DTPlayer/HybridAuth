@@ -1,7 +1,7 @@
 # HybridAuth
 
 HybridAuth is an experimental Paper plugin for hybrid Minecraft authentication.
-It lets a server accept offline/cracked players while still protecting usernames
+It lets a server accept offline-mode players while still protecting usernames
 registered in Mojang or Ely.by.
 
 ## What it does
