@@ -1,0 +1,6 @@
+name: hybridauth
+version: '${version}'
+
+main: io.refactor.hybridauth.HybridAuthPaper
+api-version: '1.21'
+load: STARTUP
