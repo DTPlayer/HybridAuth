@@ -1,8 +1,9 @@
-package io.refactor.hybridauth.login;
+package io.refactor.hybridauth.paper.nms.v1_21_4;
 
 import com.google.common.primitives.Ints;
 import io.netty.channel.ChannelDuplexHandler;
 import io.netty.channel.ChannelHandlerContext;
+import io.refactor.hybridauth.login.ProfileOverrideStore;
 import net.minecraft.network.Connection;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.protocol.game.ServerboundChatSessionUpdatePacket;
@@ -26,7 +27,7 @@ import java.util.Optional;
 import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.ThreadLocalRandom;
 
-public final class LoginPacketHandler extends ChannelDuplexHandler {
+public final class LoginPacketHandler_1_21_4 extends ChannelDuplexHandler {
 
     private final JavaPlugin plugin;
     private final SessionProfileService profileService;
@@ -34,7 +35,11 @@ public final class LoginPacketHandler extends ChannelDuplexHandler {
     private ChallengeState challengeState;
     private AuthResult authResult;
 
-    public LoginPacketHandler(JavaPlugin plugin, SessionProfileService profileService, ProfileOverrideStore profileOverrideStore) {
+    public LoginPacketHandler_1_21_4(
+            JavaPlugin plugin,
+            SessionProfileService profileService,
+            ProfileOverrideStore profileOverrideStore
+    ) {
         this.plugin = plugin;
         this.profileService = profileService;
         this.profileOverrideStore = profileOverrideStore;
@@ -54,7 +59,8 @@ public final class LoginPacketHandler extends ChannelDuplexHandler {
 
         if (packet instanceof ServerboundChatSessionUpdatePacket && authResult != null
                 && authResult.status() != PremiumStatus.PREMIUM) {
-            plugin.getLogger().fine("Dropped chat session update for " + authResult.status() + " player " + authResult.username());
+            plugin.getLogger().fine("Dropped chat session update for " + authResult.status()
+                    + " player " + authResult.username());
             return;
         }
 
@@ -69,7 +75,8 @@ public final class LoginPacketHandler extends ChannelDuplexHandler {
                 .whenComplete((statuses, throwable) -> ctx.channel().eventLoop().execute(() -> {
                     if (throwable != null) {
                         disconnect(ctx, "Authentication servers are unavailable.");
-                        plugin.getLogger().warning("Failed to lookup protected profile for " + username + ": " + throwable.getMessage());
+                        plugin.getLogger().warning("Failed to lookup protected profile for "
+                                + username + ": " + throwable.getMessage());
                         return;
                     }
 
@@ -121,7 +128,7 @@ public final class LoginPacketHandler extends ChannelDuplexHandler {
         try {
             SecretKey secretKey = keyPacket.getSecretKey(privateKey);
             serverHash = new BigInteger(Crypt.digestData("", server.getKeyPair().getPublic(), secretKey)).toString(16);
-            getConnection(ctx).setupEncryption(secretKey);
+            getConnection(ctx).setEncryptionKey(secretKey);
         } catch (CryptException exception) {
             disconnect(ctx, "Protocol error.");
             plugin.getLogger().warning("Failed to complete login encryption: " + exception.getMessage());
@@ -133,13 +140,15 @@ public final class LoginPacketHandler extends ChannelDuplexHandler {
                 .whenComplete((result, throwable) -> ctx.channel().eventLoop().execute(() -> {
                     if (throwable != null) {
                         disconnect(ctx, "Failed to verify username.");
-                        plugin.getLogger().warning("Failed to verify session for " + state.hello().name() + ": " + throwable.getMessage());
+                        plugin.getLogger().warning("Failed to verify session for "
+                                + state.hello().name() + ": " + throwable.getMessage());
                         return;
                     }
 
                     if (result.isEmpty()) {
                         disconnect(ctx, "Invalid session.");
-                        plugin.getLogger().warning("Protected username " + state.hello().name() + " tried to join without a valid session.");
+                        plugin.getLogger().warning("Protected username " + state.hello().name()
+                                + " tried to join without a valid session.");
                         return;
                     }
 

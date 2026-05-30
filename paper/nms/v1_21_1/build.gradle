@@ -1,0 +1,21 @@
+plugins {
+    id 'java-library'
+    id("io.papermc.paperweight.userdev") version "2.0.0-beta.21"
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+}
+
+dependencies {
+    compileOnly project(':common')
+    compileOnly project(':paper:api')
+
+    compileOnly 'io.papermc.paper:paper-api:1.21.1-R0.1-SNAPSHOT'
+    paperweight.paperDevBundle("1.21.1-R0.1-SNAPSHOT")
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release.set(21)
+}

@@ -39,5 +39,6 @@ rootProject.name = 'hybridauth-root'
 
 include 'common'
 include 'paper'
-
-include 'common'
+include 'paper:api'
+include 'paper:nms:v1_21_1'
+include 'paper:nms:v1_21_4'
