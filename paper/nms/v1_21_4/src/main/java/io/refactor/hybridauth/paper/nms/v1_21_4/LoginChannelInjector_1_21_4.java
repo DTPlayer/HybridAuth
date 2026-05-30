@@ -1,19 +1,21 @@
-package io.refactor.hybridauth.login;
+package io.refactor.hybridauth.paper.nms.v1_21_4;
 
 import io.netty.channel.Channel;
 import io.netty.channel.ChannelHandler;
 import io.netty.channel.ChannelPipeline;
 import io.papermc.paper.network.ChannelInitializeListenerHolder;
+import io.refactor.hybridauth.login.LoginInjector;
+import io.refactor.hybridauth.login.ProfileOverrideStore;
 import net.kyori.adventure.key.Key;
-import net.minecraft.server.MinecraftServer;
 import net.minecraft.network.Connection;
+import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.network.ServerConnectionListener;
 import org.bukkit.plugin.java.JavaPlugin;
 import profile.SessionProfileService;
 
 import java.util.List;
 
-public class LoginChannelInjector {
+public final class LoginChannelInjector_1_21_4 implements LoginInjector {
     private static final String HANDLER_NAME = "hybridauth_login_handler";
     private static final Key LISTENER_KEY = Key.key("hybridauth", "login_channel_injector");
 
@@ -21,7 +23,7 @@ public class LoginChannelInjector {
     private final SessionProfileService profileService;
     private final ProfileOverrideStore profileOverrideStore;
 
-    public LoginChannelInjector(
+    public LoginChannelInjector_1_21_4(
             JavaPlugin plugin,
             SessionProfileService profileService,
             ProfileOverrideStore profileOverrideStore
@@ -31,6 +33,7 @@ public class LoginChannelInjector {
         this.profileOverrideStore = profileOverrideStore;
     }
 
+    @Override
     public void inject() {
         ChannelInitializeListenerHolder.addListener(LISTENER_KEY, this::injectChannel);
 
@@ -38,6 +41,7 @@ public class LoginChannelInjector {
         plugin.getLogger().info("Login injector registered. Existing connections injected: " + injected);
     }
 
+    @Override
     public void close() {
         ChannelInitializeListenerHolder.removeListener(LISTENER_KEY);
         removeFromExistingConnections();
@@ -89,7 +93,8 @@ public class LoginChannelInjector {
             return false;
         }
 
-        pipeline.addBefore("packet_handler", HANDLER_NAME, new LoginPacketHandler(plugin, profileService, profileOverrideStore));
+        pipeline.addBefore("packet_handler", HANDLER_NAME,
+                new LoginPacketHandler_1_21_4(plugin, profileService, profileOverrideStore));
         return true;
     }
 

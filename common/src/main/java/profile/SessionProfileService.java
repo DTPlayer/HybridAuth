@@ -111,11 +111,10 @@ public final class SessionProfileService {
 
         Optional<ProfileResponse> profileTextures = findProfile(ELY_PROFILE_TEXTURES_ENDPOINT.resolve(
                 encodePath(username) + "?unsigned=false"));
-        if (profileTextures.isPresent()) {
-            return textureProperties(profileTextures.get().properties());
-        }
+        return profileTextures
+                .map(profileResponse -> textureProperties(profileResponse.properties()))
+                .orElseGet(List::of);
 
-        return List.of();
     }
 
     private List<TextureProperty> textureProperties(List<TextureProperty> properties) {

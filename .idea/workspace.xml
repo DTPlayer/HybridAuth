@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="381e6077-aa36-4692-8755-3fe89d7d6d86" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/paper/api/build.gradle" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/paper/api/src/main/java/io/refactor/hybridauth/login/LoginInjector.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/paper/api/src/main/java/io/refactor/hybridauth/login/LoginInjectorProvider.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/paper/nms/v1_21_1/build.gradle" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/paper/nms/v1_21_1/src/main/java/io/refactor/hybridauth/paper/nms/v1_21_1/LoginInjectorProvider_1_21_1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/paper/nms/v1_21_4/build.gradle" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/paper/nms/v1_21_4/src/main/java/io/refactor/hybridauth/paper/nms/v1_21_4/LoginChannelInjector_1_21_4.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/paper/nms/v1_21_4/src/main/java/io/refactor/hybridauth/paper/nms/v1_21_4/LoginInjectorProvider_1_21_4.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/paper/nms/v1_21_4/src/main/java/io/refactor/hybridauth/paper/nms/v1_21_4/LoginPacketHandler_1_21_4.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/common/src/main/java/profile/ProfileResolver.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/common/src/main/java/profile/SessionProfileService.java" beforeDir="false" afterPath="$PROJECT_DIR$/common/src/main/java/profile/SessionProfileService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/paper/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/java/io/refactor/hybridauth/HybridAuthPaper.java" beforeDir="false" afterPath="$PROJECT_DIR$/paper/src/main/java/io/refactor/hybridauth/HybridAuthPaper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/java/io/refactor/hybridauth/login/LoginChannelInjector.java" beforeDir="false" afterPath="$PROJECT_DIR$/paper/nms/v1_21_1/src/main/java/io/refactor/hybridauth/paper/nms/v1_21_1/LoginChannelInjector_1_21_1.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/java/io/refactor/hybridauth/login/LoginPacketHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/paper/nms/v1_21_1/src/main/java/io/refactor/hybridauth/paper/nms/v1_21_1/LoginPacketHandler_1_21_1.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/java/io/refactor/hybridauth/login/ProfileOverrideStore.java" beforeDir="false" afterPath="$PROJECT_DIR$/paper/api/src/main/java/io/refactor/hybridauth/login/ProfileOverrideStore.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/settings.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/settings.gradle" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <task path="$PROJECT_DIR$">
+          <activation />
+        </task>
+        <projects_view>
+          <tree_state>
+            <expand>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="hybridauth-root" type="f1a62948:ProjectNode" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="hybridauth-root" type="f1a62948:ProjectNode" />
+                <item name="paper" type="2d1252cf:ModuleNode" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="hybridauth-root" type="f1a62948:ProjectNode" />
+                <item name="paper" type="2d1252cf:ModuleNode" />
+                <item name="Tasks" type="e4a08cd1:TasksNode" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="hybridauth-root" type="f1a62948:ProjectNode" />
+                <item name="paper" type="2d1252cf:ModuleNode" />
+                <item name="Tasks" type="e4a08cd1:TasksNode" />
+                <item name="run paper" type="c8890929:TasksNode$1" />
+              </path>
+            </expand>
+            <select />
+          </tree_state>
+        </projects_view>
+      </state>
+    </system>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Record" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;DTPlayer&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/DTPlayer/HybridAuth.git&quot;,
+    &quot;accountId&quot;: &quot;7c2904c7-879f-4a0e-b3bf-71cec8b2a044&quot;
+  }
+}</component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3EN28CRI4GrvCxUGcq87mnwIrom" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Gradle.HybridAuth [:forge:createMcpToSrg].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.HybridAuth [:paper:runServer].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;jdk.selected.JDK&quot;: &quot;21&quot;,
+    &quot;jdk.selected.com.intellij.ui.dsl.builder.impl.RowImpl.sdk&quot;: &quot;21&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/reff06/IdeaProjects/HybridAuth/paper/nms&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;jdk.preference.JDK&quot;: [
+      &quot;21=/usr/lib/jvm/default&quot;
+    ],
+    &quot;jdk.preference.com.intellij.ui.dsl.builder.impl.RowImpl.sdk&quot;: [
+      &quot;21=/usr/lib/jvm/default&quot;
+    ]
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/paper/nms" />
+      <recent name="$PROJECT_DIR$/paper/src/main/java/io/refactor/hybridauth/login" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="HybridAuth [:paper:runServer]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value=":paper:runServer" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>true</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <ExternalSystemDebugDisabled>false</ExternalSystemDebugDisabled>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>false</RunAsTest>
+      <GradleProfilingDisabled>false</GradleProfilingDisabled>
+      <GradleCoverageDisabled>false</GradleCoverageDisabled>
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="hybridauth-root.paper.api.test" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="hybridauth-root.paper.api.test" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Gradle.HybridAuth [:paper:runServer]" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.24374.151" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.24374.151" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="381e6077-aa36-4692-8755-3fe89d7d6d86" name="Changes" comment="" />
+      <created>1780004545522</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1780004545522</updated>
+      <workItem from="1780004546764" duration="4734000" />
+      <workItem from="1780009290199" duration="979000" />
+      <workItem from="1780010289642" duration="966000" />
+      <workItem from="1780062145458" duration="8886000" />
+      <workItem from="1780083161720" duration="7330000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
