@@ -44,9 +44,3 @@ paper/build/libs/
 4. Restart the server.
 
 No commands or configuration files are currently provided.
-
-## Status
-
-This project is in early development. It currently targets Paper `1.21.1` and
-uses internal Minecraft/Paper login classes, so compatibility with other server
-versions is not guaranteed.
