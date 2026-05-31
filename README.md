@@ -14,7 +14,7 @@ registered in Mojang or Ely.by.
 
 ## Requirements
 
-- Paper `1.21.1`
+- Paper `1.21.x`
 - Java `21`
 - Server access to Mojang and Ely.by authentication endpoints
 
