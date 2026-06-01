@@ -5,25 +5,30 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="381e6077-aa36-4692-8755-3fe89d7d6d86" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/paper/api/build.gradle" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/paper/api/src/main/java/io/refactor/hybridauth/login/LoginInjector.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/paper/api/src/main/java/io/refactor/hybridauth/login/LoginInjectorProvider.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/paper/nms/v1_21_1/build.gradle" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/paper/nms/v1_21_1/src/main/java/io/refactor/hybridauth/paper/nms/v1_21_1/LoginInjectorProvider_1_21_1.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/paper/nms/v1_21_4/build.gradle" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/paper/nms/v1_21_4/src/main/java/io/refactor/hybridauth/paper/nms/v1_21_4/LoginChannelInjector_1_21_4.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/paper/nms/v1_21_4/src/main/java/io/refactor/hybridauth/paper/nms/v1_21_4/LoginInjectorProvider_1_21_4.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/paper/nms/v1_21_4/src/main/java/io/refactor/hybridauth/paper/nms/v1_21_4/LoginPacketHandler_1_21_4.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/.name" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/src/main/java/profile/ProfileStore.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/paper/api/src/main/java/io/refactor/hybridauth/AbstractHybridAuthPaper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/velocity/build.gradle.kts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/velocity/gradle.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/velocity/gradle/wrapper/gradle-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/velocity/src/main/java/io/refactor/hybridAuth/HybridAuth.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/velocity/src/main/java/io/refactor/hybridAuth/HybridAuthConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/velocity/src/main/java/io/refactor/hybridAuth/models/VelocityLoginDecision.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/velocity/src/main/java/io/refactor/hybridAuth/services/VelocityLoginService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/velocity/src/main/resources/velocity-plugin.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/gradle.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/build.gradle" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/common/src/main/java/profile/ProfileResolver.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/common/src/main/java/profile/PremiumStatus.java" beforeDir="false" afterPath="$PROJECT_DIR$/common/src/main/java/profile/PremiumStatus.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/common/src/main/java/profile/SessionProfileService.java" beforeDir="false" afterPath="$PROJECT_DIR$/common/src/main/java/profile/SessionProfileService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/paper/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/nms/v1_21_1/src/main/java/io/refactor/hybridauth/paper/nms/v1_21_1/LoginPacketHandler_1_21_1.java" beforeDir="false" afterPath="$PROJECT_DIR$/paper/nms/v1_21_1/src/main/java/io/refactor/hybridauth/paper/nms/v1_21_1/LoginPacketHandler_1_21_1.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/nms/v1_21_4/src/main/java/io/refactor/hybridauth/paper/nms/v1_21_4/LoginPacketHandler_1_21_4.java" beforeDir="false" afterPath="$PROJECT_DIR$/paper/nms/v1_21_4/src/main/java/io/refactor/hybridauth/paper/nms/v1_21_4/LoginPacketHandler_1_21_4.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/paper/src/main/java/io/refactor/hybridauth/HybridAuthPaper.java" beforeDir="false" afterPath="$PROJECT_DIR$/paper/src/main/java/io/refactor/hybridauth/HybridAuthPaper.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/java/io/refactor/hybridauth/login/LoginChannelInjector.java" beforeDir="false" afterPath="$PROJECT_DIR$/paper/nms/v1_21_1/src/main/java/io/refactor/hybridauth/paper/nms/v1_21_1/LoginChannelInjector_1_21_1.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/java/io/refactor/hybridauth/login/LoginPacketHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/paper/nms/v1_21_1/src/main/java/io/refactor/hybridauth/paper/nms/v1_21_1/LoginPacketHandler_1_21_1.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/paper/src/main/java/io/refactor/hybridauth/login/ProfileOverrideStore.java" beforeDir="false" afterPath="$PROJECT_DIR$/paper/api/src/main/java/io/refactor/hybridauth/login/ProfileOverrideStore.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/paper/src/main/java/io/refactor/hybridauth/login/LoginProfileListener.java" beforeDir="false" afterPath="$PROJECT_DIR$/paper/api/src/main/java/io/refactor/hybridauth/login/LoginProfileListener.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/settings.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/settings.gradle" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -52,20 +57,20 @@
               <path>
                 <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
                 <item name="hybridauth-root" type="f1a62948:ProjectNode" />
-                <item name="paper" type="2d1252cf:ModuleNode" />
+                <item name="velocity" type="2d1252cf:ModuleNode" />
               </path>
               <path>
                 <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
                 <item name="hybridauth-root" type="f1a62948:ProjectNode" />
-                <item name="paper" type="2d1252cf:ModuleNode" />
+                <item name="velocity" type="2d1252cf:ModuleNode" />
                 <item name="Tasks" type="e4a08cd1:TasksNode" />
               </path>
               <path>
                 <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
                 <item name="hybridauth-root" type="f1a62948:ProjectNode" />
-                <item name="paper" type="2d1252cf:ModuleNode" />
+                <item name="velocity" type="2d1252cf:ModuleNode" />
                 <item name="Tasks" type="e4a08cd1:TasksNode" />
-                <item name="run paper" type="c8890929:TasksNode$1" />
+                <item name="run velocity" type="c8890929:TasksNode$1" />
               </path>
             </expand>
             <select />
@@ -110,39 +115,41 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Gradle.HybridAuth [:forge:createMcpToSrg].executor&quot;: &quot;Run&quot;,
-    &quot;Gradle.HybridAuth [:paper:runServer].executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;jdk.selected.JDK&quot;: &quot;21&quot;,
-    &quot;jdk.selected.com.intellij.ui.dsl.builder.impl.RowImpl.sdk&quot;: &quot;21&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/home/reff06/IdeaProjects/HybridAuth/paper/nms&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Gradle.HybridAuth [:forge:createMcpToSrg].executor": "Run",
+    "Gradle.HybridAuth [:paper:runServer].executor": "Run",
+    "Gradle.HybridAuth [:velocity:runVelocity].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "develop",
+    "jdk.selected.JDK": "21",
+    "jdk.selected.com.intellij.ui.dsl.builder.impl.RowImpl.sdk": "21",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/reff06/IdeaProjects/HybridAuth/paper/nms",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
   },
-  &quot;keyToStringList&quot;: {
-    &quot;jdk.preference.JDK&quot;: [
-      &quot;21=/usr/lib/jvm/default&quot;
+  "keyToStringList": {
+    "jdk.preference.JDK": [
+      "21=/usr/lib/jvm/default"
     ],
-    &quot;jdk.preference.com.intellij.ui.dsl.builder.impl.RowImpl.sdk&quot;: [
-      &quot;21=/usr/lib/jvm/default&quot;
+    "jdk.preference.com.intellij.ui.dsl.builder.impl.RowImpl.sdk": [
+      "21=/usr/lib/jvm/default"
     ]
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/paper/nms" />
       <recent name="$PROJECT_DIR$/paper/src/main/java/io/refactor/hybridauth/login" />
     </key>
   </component>
-  <component name="RunManager">
+  <component name="RunManager" selected="Gradle.HybridAuth [:velocity:runVelocity]">
     <configuration name="HybridAuth [:paper:runServer]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
       <ExternalSystemSettings>
         <option name="executionName" />
@@ -168,19 +175,34 @@
       <GradleCoverageDisabled>false</GradleCoverageDisabled>
       <method v="2" />
     </configuration>
-    <configuration default="true" type="JetRunConfigurationType">
-      <module name="hybridauth-root.paper.api.test" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
-      <module name="hybridauth-root.paper.api.test" />
-      <option name="filePath" />
+    <configuration name="HybridAuth [:velocity:runVelocity]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value=":velocity:runVelocity" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>true</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <ExternalSystemDebugDisabled>false</ExternalSystemDebugDisabled>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>false</RunAsTest>
+      <GradleProfilingDisabled>false</GradleProfilingDisabled>
+      <GradleCoverageDisabled>false</GradleCoverageDisabled>
       <method v="2" />
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Gradle.HybridAuth [:velocity:runVelocity]" />
         <item itemvalue="Gradle.HybridAuth [:paper:runServer]" />
       </list>
     </recent_temporary>
@@ -204,7 +226,8 @@
       <workItem from="1780009290199" duration="979000" />
       <workItem from="1780010289642" duration="966000" />
       <workItem from="1780062145458" duration="8886000" />
-      <workItem from="1780083161720" duration="7330000" />
+      <workItem from="1780083161720" duration="8334000" />
+      <workItem from="1780313582336" duration="3785000" />
     </task>
     <servers />
   </component>

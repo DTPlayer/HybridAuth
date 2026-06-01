@@ -1,0 +1,6 @@
+{
+  "id": "hybridauth",
+  "name": "HybridAuth",
+  "version": "${version}",
+  "main": "io.refactor.hybridAuth.HybridAuth"
+}

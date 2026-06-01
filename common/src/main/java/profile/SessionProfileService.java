@@ -73,8 +73,8 @@ public final class SessionProfileService {
         return Optional.empty();
     }
 
-    public AuthResult cracked(String username) {
-        return new AuthResult(username, OfflineUuidUtil.offlineUuid(username), PremiumStatus.CRACKED, List.of());
+    public AuthResult offline(String username) {
+        return new AuthResult(username, OfflineUuidUtil.offlineUuid(username), PremiumStatus.OFFLINE, List.of());
     }
 
     private Optional<AuthResult> hasJoined(URI endpoint, String username, String serverHash, PremiumStatus status, boolean requestTextures)
@@ -93,7 +93,7 @@ public final class SessionProfileService {
         List<TextureProperty> textures = switch (status) {
             case PREMIUM -> textureProperties(profile.properties());
             case ELYBY -> findElyTextures(profile.name());
-            case CRACKED -> List.of();
+            case OFFLINE -> List.of();
         };
 
         return Optional.of(new AuthResult(profile.name(), parseUuid(profile.id()), status, textures));

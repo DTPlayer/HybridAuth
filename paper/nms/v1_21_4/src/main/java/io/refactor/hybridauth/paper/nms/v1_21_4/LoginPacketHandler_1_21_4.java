@@ -81,10 +81,10 @@ public final class LoginPacketHandler_1_21_4 extends ChannelDuplexHandler {
                     }
 
                     if (statuses.isEmpty()) {
-                        AuthResult cracked = profileService.cracked(username);
-                        authResult = cracked;
-                        profileOverrideStore.put(cracked);
-                        plugin.getLogger().info("Cracked login allowed for " + username + " (" + cracked.uuid() + ")");
+                        AuthResult offlined = profileService.offline(username);
+                        authResult = offlined;
+                        profileOverrideStore.put(offlined);
+                        plugin.getLogger().info("Offline login allowed for " + username + " (" + offlined.uuid() + ")");
                         ctx.fireChannelRead(hello);
                         return;
                     }

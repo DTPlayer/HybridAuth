@@ -25,12 +25,5 @@ tasks.register('buildAll') {
     group = 'build'
     description = 'Builds common and every platform module.'
 
-    dependsOn ':common:build', ':paper:build'
-}
-
-tasks.register('cleanAll') {
-    group = 'build'
-    description = 'Cleans common and every platform module.'
-
-    dependsOn ':common:clean' ':paper:clean'
+    dependsOn ':common:build', ':paper:build', ':velocity:build'
 }

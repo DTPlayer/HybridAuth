@@ -42,3 +42,4 @@ include 'paper'
 include 'paper:api'
 include 'paper:nms:v1_21_1'
 include 'paper:nms:v1_21_4'
+include "velocity"
